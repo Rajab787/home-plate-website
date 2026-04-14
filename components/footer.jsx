@@ -169,7 +169,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-border mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm">
-            &copy; {new Date().getFullYear()} Home Plate. All rights reserved.
+            {`© ${new Date().getFullYear()} Home Plate. All rights reserved.`}
           </p>
           <div className="flex gap-6 text-sm">
             <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">

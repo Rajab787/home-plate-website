@@ -3,7 +3,7 @@ const testimonials = [
     name: "Sarah Johnson",
     role: "Food Blogger",
     content:
-      "The best burger I&apos;ve ever had! The patty is perfectly seasoned and the secret sauce is absolutely incredible. Home Plate is my go-to spot.",
+      "The best burger I've ever had! The patty is perfectly seasoned and the secret sauce is absolutely incredible. Home Plate is my go-to spot.",
     rating: 5,
   },
   {
@@ -29,7 +29,7 @@ const testimonials = [
   },
 ];
 
-function StarRating({ rating }: { rating: number }) {
+function StarRating({ rating }) {
   return (
     <div className="flex gap-1">
       {[...Array(rating)].map((_, i) => (
@@ -59,7 +59,7 @@ export default function Testimonials() {
             CUSTOMER REVIEWS
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Don&apos;t just take our word for it - hear from our happy customers
+            {"Don't just take our word for it - hear from our happy customers"}
           </p>
         </div>
 
@@ -72,7 +72,7 @@ export default function Testimonials() {
             >
               <StarRating rating={testimonial.rating} />
               <p className="text-foreground mt-6 mb-8 text-lg leading-relaxed">
-                &ldquo;{testimonial.content}&rdquo;
+                {`"${testimonial.content}"`}
               </p>
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center">
